@@ -1,9 +1,11 @@
 ## Getting Started
 
-* [Getting Started with Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
-    * <font color=red>红色测试</font>
-    * [Cheat Sheet](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
-* [API Reference](http://onevcat.github.io/Kingfisher/)
+<ul>
+<li>[Getting Started with Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)</li>
+<li>测试</li>
+<li>[Cheat Sheet](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)</li>
+<li>[API Reference](http://onevcat.github.io/Kingfisher/)</li>
+</ul>
 
 ## Migration Guide
 
